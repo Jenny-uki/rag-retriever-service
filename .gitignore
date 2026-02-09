@@ -1,0 +1,40 @@
+# specific files to ignore
+scripts/01_clean_data.py
+scripts/01_extract_table.py
+scripts/02test.py
+scripts/02_chunk_v1.py
+scripts/02_chunk_v2.py
+scripts/test.py
+
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# env
+.venv/
+venv/
+env/
+
+# secrets
+.env
+.env.*
+*.key
+
+# outputs / artifacts
+out/
+test_output.zip
+
+# data (通常不提交，除非很小且必须)
+data/
+data_parsed/
+online_clean/
+online_mineru_parse/
+
+# logs
+*.log
+
+# IDE
+.vscode/
+.idea/

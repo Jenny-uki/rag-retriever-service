@@ -1,0 +1,16 @@
+{
+    "input_md": "C:/Users/hp/OneDrive - University of Aberdeen/实习/桌面机器人/rag_build/out/cleaned5.md",
+    "out_dir": "out",
+    "min_chunk_chars": 120,
+    "max_chunk_chars": 1600,
+    "overlap_chars": 120,
+
+    "embedding": {
+    "provider": "sentence_transformers",
+    "model": "BAAI/bge-small-zh-v1.5"
+    },
+
+    "bm25": {
+    "enabled": true
+    }
+}
